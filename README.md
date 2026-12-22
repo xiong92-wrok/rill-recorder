@@ -44,15 +44,15 @@ swift build -c release --product RillRecorder
 生成带权限说明和 ad-hoc 签名的应用包：
 
 ```bash
-./Scripts/package-app.sh native
+bash Scripts/package-app.sh native
 ```
 
 也可以指定架构：
 
 ```bash
-./Scripts/package-app.sh arm64
-./Scripts/package-app.sh x86_64
-./Scripts/package-app.sh universal
+bash Scripts/package-app.sh arm64
+bash Scripts/package-app.sh x86_64
+bash Scripts/package-app.sh universal
 ```
 
 产物位于 `dist/Rill Recorder.app`。直接运行未打包的命令行可执行文件时，系统无法读取 `Info.plist` 中的权限用途说明，实际测试请使用应用包。
