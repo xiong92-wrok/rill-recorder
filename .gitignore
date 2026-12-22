@@ -1,0 +1,23 @@
+.build/
+.swiftpm/
+dist/
+DerivedData/
+*.xcuserstate
+*.xcworkspace/xcuserdata/
+*.xcodeproj/xcuserdata/
+.DS_Store
+
+# Local recordings and test artifacts
+*.mov
+*.mp4
+*.m4a
+*.wav
+*.srt
+*.txt.tmp
+selftest-output/
+
+# Local editor and environment files
+.env
+.env.*
+.idea/
+.vscode/
